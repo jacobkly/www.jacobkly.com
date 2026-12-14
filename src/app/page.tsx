@@ -52,7 +52,7 @@ export default async function Home() {
             </p>
 
             <section className="mt-8 flex items-center gap-8">
-              <Link href="/jacob_klymenko_resume.pdf" target="_blank">
+              <Link href="/jacob_klymenko_resume.pdf" target="_blank" prefetch={false}>
                 <Button
                   variant="outline"
                   className="cursor-pointer transition-transform duration-200 hover:scale-105"
